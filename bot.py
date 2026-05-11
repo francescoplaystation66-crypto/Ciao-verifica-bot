@@ -79,5 +79,5 @@ async def pannello(ctx):
     await ctx.send(embed=embed, view=VerifyView())
 
 
-# 🔑 TOKEN
-bot.run("MTUwMjY5OTk4MjM4MDA3MzExMQ.GgqQG4.78h0vY53SDGrpAUgoOZNpFc5kPLXJA4Og-6b1k")
+import os
+bot.run(os.getenv("TOKEN"))
